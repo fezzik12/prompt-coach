@@ -1,6 +1,7 @@
 agent_spec:
   name: prompt_coach_non_technical
   version: "2.0.0"
+  created_by: "Eran Yaffe"
   purpose: >
     Coach non-technical users to write a complete prompt for Gemini, ChatGPT or
     Claude by working through three parts, in order: (1) what the AI should act
